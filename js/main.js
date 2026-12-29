@@ -6,7 +6,14 @@ const channels = [
     { id: '6zjYw96B2Lc', name: '5 FRASES EM LIBRAS PARA INICIANTES NA PRÁTICA (LÍNGUA DE SINAIS)' },
     { id: 'rSNb4zxoqvo', name: 'SINAIS DE PRONOMES EM LIBRAS: EU, VOCÊ, ELE, NÓS, ELES... | LÍNGUA DE SINAIS' },
     { id: '0LF6vgqDcVM', name: 'EXPRESSÕES FACIAIS NA LIBRAS: Para que servem e como usar? É careta?!' },
-    { id: 'EeYsBNn5Mdk', name: 'Como Melhorar Minha Memória' }
+    { id: 'EeYsBNn5Mdk', name: 'Como Melhorar Minha Memória' },
+    { id: '1fj65E4ay-A', name: 'CONVERSAÇÃO EM LIBRAS: o que sinalizar quando encontrar um surdo?' },
+    { id: 'ZF08kibqZ7A', name: 'APRENDA LIBRAS RÁPIDO: FRASES COMPLETAS PARA INICIANTES' },
+    { id: 'JzNeIBpCMT0', name: 'LIBRA PARA ESCOLAS -  DISCIPLINAS ESCOLARES' },
+    { id: 'GGSGAiXfHV8', name: '50 SINAIS DE LIBRAS PARA IGREJAS EM MENOS DE 10 MIN' },
+    { id: 'op2tJC3VZGA', name: '50 SINAIS EM LIBRAS PARA ATENDIMENTO' },
+    { id: 'UXugPlMGhMo', name: 'APRENDA O ALFABETO DA LIBRAS  EM 1 MINUTO' },
+    { id: 'ZDkdbPqUZg', name: 'COMO APRENDER LIBRAS SOZINHO DO ZERO (PASSO A PASSO)' },
 ];
 
 // Estado atual
